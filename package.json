@@ -1,0 +1,1 @@
+{ "name": "csfire-reborn-server", "version": "1.0.0", "description": "Servidor online CS FIRE: REBORN (WebSocket, sem dependências)", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=16" }, "license": "UNLICENSED" }
