@@ -9,8 +9,8 @@
  *   PORT=3000
  *   HOST=0.0.0.0
  *   ADMIN_USER=admin
- *   ADMIN_PASSWORD=troque-esta-senha
- *   ADMIN_TOKEN=opcional-token-fixo-para-admin
+ *   ADMIN_PASSWORD=lucas44567890
+ *   ADMIN_TOKEN=permanente
  *   DATA_FILE=./data/minefire.json
  */
 
